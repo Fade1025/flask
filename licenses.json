@@ -1,0 +1,29 @@
+{
+  "licenses": {
+    "DEMO-1234-5678-ABCD": {
+      "status": "used",
+      "created_at": "2025-10-29T15:04:14.480120",
+      "activated_at": "2025-10-29T15:11:33.689722",
+      "machine_id": "1455a9991ec635492329b883e868da46",
+      "expire_days": 365,
+      "max_activations": 1
+    },
+    "TEST-AAAA-BBBB-CCCC": {
+      "status": "unused",
+      "created_at": "2025-10-29T15:04:14.480126",
+      "activated_at": null,
+      "machine_id": null,
+      "expire_days": 30,
+      "max_activations": 1
+    }
+  },
+  "activations": {
+    "DEMO-1234-5678-ABCD": {
+      "activation_id": "93eb607b34f902549741ed4960c01e9e",
+      "license_key": "DEMO-1234-5678-ABCD",
+      "machine_id": "1455a9991ec635492329b883e868da46",
+      "activated_at": "2025-10-29T15:11:33.689722",
+      "expire_at": "2026-10-29T15:11:33.689722"
+    }
+  }
+}
